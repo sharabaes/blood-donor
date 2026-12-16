@@ -1,0 +1,87 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root {
+  --primary-red: #DC3545;
+  --primary-red-hover: #BB2D3B;
+  --dark-red: #8B0000;
+  --light-red: #FFF5F5;
+  --accent-blue: #0D6EFD;
+  --accent-teal: #20C997;
+  --bg-light: #F8F9FA;
+  --text-dark: #1E293B;
+  --text-muted: #64748B;
+  --card-border: rgba(226, 232, 240, 0.8);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 30px rgba(220, 53, 69, 0.12);
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+.brand-text {
+  color: var(--primary-red);
+  font-weight: 800;
+}
+
+.btn-emergency {
+  background: linear-gradient(135deg, #DC3545 0%, #B02A37 100%);
+  color: white;
+  font-weight: 600;
+  border: none;
+  box-shadow: 0 4px 14px rgba(220, 53, 69, 0.35);
+  transition: all 0.25s ease;
+}
+
+.btn-emergency:hover {
+  background: linear-gradient(135deg, #B02A37 0%, #8B0000 100%);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(220, 53, 69, 0.45);
+}
+
+.card-custom {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.25s ease;
+}
+
+.card-custom:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.pulse-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  animation: pulse-ring 2s infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(220, 53, 69, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+  }
+}
